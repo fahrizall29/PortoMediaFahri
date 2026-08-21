@@ -11,7 +11,7 @@ window.CV_DATA = {
     "phone": "+62 858-0316-5340",
     "location": "Batang, Jawa Tengah, Indonesia",
     "profile_image": "potrait-formal.jpg",
-    "cv_pdf_link": "https://drive.google.com/file/d/1n5Qg_4KkqFJGaFBT2iJBtXt9zCgPWYRp/view?usp=drive_link",
+    "cv_pdf_link": "https://drive.google.com/file/d/1wQ5JX1IohQhaZPcs0TW9wFPILNWeOPoE/view?usp=sharing",
     "socials": {
       "linkedin": "https://linkedin.com/in/muhammadfahrizal290504",
       "github": "https://github.com/fahrizall29",

@@ -2,7 +2,7 @@
 
 Selamat datang di repository portofolio web interaktif **Muhammad Fahrizal**. Website ini dibangun untuk menampilkan profil profesional, rekam jejak pengalaman kerja, keahlian teknis & kreatif, serta tautan ke bukti portofolio lapangan secara terstruktur dan transparan.
 
-🌐 **Live Demo:** [https://fahrizall29.github.io/Portofahrizal/](https://fahrizall29.github.io/Portofahrizal/) *(Sesuaikan jika ada perubahan URL)*
+🌐 **Live Demo:** https://fahrizall29.github.io/PortoMediaFahri/
 
 ---
 

@@ -152,8 +152,8 @@ function renderExperiences(experiences) {
       ? exp.skills.map(s => `<span class="skill-tag">${s}</span>`).join('')
       : '';
       
-    const igLink = exp.bukti_ig_link || 'https://www.instagram.com/';
-    const igLabel = exp.bukti_label || 'Instagram Proof';
+    const igLink = exp.bukti_ig_link;
+    const igLabel = exp.bukti_label || 'Bukti tersedia saat diminta';
 
     item.innerHTML = `
       <div class="timeline-node"></div>
@@ -165,11 +165,10 @@ function renderExperiences(experiences) {
         <div class="role-title">${exp.role}</div>
         <p class="timeline-desc">${exp.description}</p>
         <div class="skill-tags">${skillChips}</div>
-        <a href="${igLink}" target="_blank" rel="noopener noreferrer" class="btn-ig-proof" title="Lihat bukti kerja di ${igLabel}">
-          <i class="fab fa-instagram"></i>
-          <span>${igLabel}</span>
+        ${igLink ? `<a href="${igLink}" target="_blank" rel="noopener noreferrer" class="btn-ig-proof" title="Lihat bukti kerja di ${igLabel}">
+          <i class="fab fa-instagram"></i><span>${igLabel}</span>
           <i class="fas fa-external-link-alt" style="font-size:0.75rem;"></i>
-        </a>
+        </a>` : `<span class="internal-proof"><i class="fas fa-shield-alt"></i> ${igLabel}</span>`}
       </div>
     `;
     
@@ -191,15 +190,15 @@ function renderProjects(projects) {
       ? proj.tags.map(t => `<span class="project-tag">${t}</span>`).join('')
       : '';
 
-    const projLink = proj.bukti_ig_link || 'https://github.com/fahrizall29';
-    const projLabel = proj.bukti_label || 'Buka Link Proyek';
+    const projLink = proj.bukti_ig_link;
+    const projLabel = proj.bukti_label || 'Buka bukti proyek';
 
     let iconClass = 'fas fa-external-link-alt';
-    if (projLink.includes('drive.google.com')) {
+    if (projLink && projLink.includes('drive.google.com')) {
       iconClass = 'fab fa-google-drive';
-    } else if (projLink.includes('github.com')) {
+    } else if (projLink && projLink.includes('github.com')) {
       iconClass = 'fab fa-github';
-    } else if (projLink.includes('github.io')) {
+    } else if (projLink && projLink.includes('github.io')) {
       iconClass = 'fas fa-globe';
     }
 
@@ -211,6 +210,11 @@ function renderProjects(projects) {
           <span class="project-role">${proj.role}</span>
         </div>
       </div>
+
+      ${proj.image ? `<figure class="project-evidence">
+        <img src="${proj.image}" alt="${proj.image_alt || `Dokumentasi ${proj.title}`}" loading="lazy">
+        ${proj.image_caption ? `<figcaption>${proj.image_caption}</figcaption>` : ''}
+      </figure>` : ''}
 
       <div class="project-tags-row">${tags}</div>
 
@@ -226,11 +230,10 @@ function renderProjects(projects) {
       </div>
 
       <div class="project-card-footer">
-        <a href="${projLink}" target="_blank" rel="noopener noreferrer" class="btn-project-link">
-          <i class="${iconClass}"></i>
-          <span>${projLabel}</span>
+        ${projLink ? `<a href="${projLink}" target="_blank" rel="noopener noreferrer" class="btn-project-link">
+          <i class="${iconClass}"></i><span>${projLabel}</span>
           <i class="fas fa-arrow-up-right-from-square" style="font-size:0.75rem;"></i>
-        </a>
+        </a>` : `<span class="project-proof-note"><i class="fas fa-lock"></i> ${projLabel}</span>`}
       </div>
     `;
 
@@ -352,21 +355,14 @@ function initFormHandler() {
   form.addEventListener('submit', (e) => {
     e.preventDefault();
     const btn = form.querySelector('button[type="submit"]');
-    const originalText = btn.innerHTML;
-    
-    btn.disabled = true;
-    btn.innerHTML = `<i class="fas fa-spinner fa-spin"></i> Mengirim...`;
-    
-    setTimeout(() => {
-      btn.innerHTML = `<i class="fas fa-check-circle"></i> Pesan Terkirim!`;
-      btn.style.background = 'linear-gradient(135deg, #10b981 0%, #059669 100%)';
-      form.reset();
-      
-      setTimeout(() => {
-        btn.disabled = false;
-        btn.innerHTML = originalText;
-        btn.style.background = '';
-      }, 3000);
-    }, 1200);
+    const name = document.getElementById('contact-name').value.trim();
+    const email = document.getElementById('contact-email').value.trim();
+    const message = document.getElementById('contact-message').value.trim();
+    const subject = encodeURIComponent(`Peluang kerja untuk Muhammad Fahrizal — dari ${name}`);
+    const body = encodeURIComponent(`Nama: ${name}\nEmail: ${email}\n\nPesan:\n${message}`);
+
+    btn.innerHTML = `<i class="fas fa-envelope"></i> Membuka email...`;
+    window.location.href = `mailto:fahrizal55250@gmail.com?subject=${subject}&body=${body}`;
+    setTimeout(() => { btn.innerHTML = `<span>Kirim Pesan</span><i class="fas fa-paper-plane"></i>`; }, 800);
   });
 }

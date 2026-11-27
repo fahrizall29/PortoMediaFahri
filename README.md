@@ -9,17 +9,18 @@ Selamat datang di repository portofolio web interaktif **Muhammad Fahrizal**. We
 ## 👤 Tentang Saya
 
 **Muhammad Fahrizal**
-*Digital Content Strategist · Event Operations Lead · IT & System Analyst*
+*Corporate Communication · Visual Media · Event & Client Relations*
 
-Lulusan S1 Sistem Informasi Universitas Dian Nuswantoro (IPK 3.54/4.00) dengan kombinasi keahlian di bidang teknologi informasi, strategi konten digital, dan manajemen operasional event. Memilki latar belakang dalam analisis sistem, pengelolaan basis data, dan optimalisasi workflow (SOP). Terbiasa menggunakan pendekatan berbasis data (*data-driven*) serta pemecahan masalah teknis (IT troubleshooting) untuk mengelola strategi media sosial, dokumentasi visual (fotografi & videografi), serta memastikan efisiensi eksekusi proyek.
+Lulusan S1 Sistem Informasi Universitas Dian Nuswantoro (IPK 3,54/4,00) dengan pengalaman media visual, pengelolaan konten, koordinasi event, dan komunikasi dengan klien. Portofolio juga menampilkan nilai tambah di administrasi, Excel, web administration, serta dukungan sistem informasi.
 
 ---
 
 ## 🛠️ Fitur Website Portofolio
 
 - **Responsive & Modern UI/UX:** Tampilan minimalis yang nyaman diakses dari perangkat mobile maupun desktop.
-- **Dynamic Experience Timeline:** Penyajian riwayat kerja yang rapi dilengkapi dengan tombol tautan langsung (*Google Drive / Instagram*) ke bukti pengerjaan proyek.
-- **Data-Driven Architecture:** Menggunakan struktur data terpisah (`cv_data.json`) untuk memudahkan pembaruan konten dan integrasi masa depan.
+- **Dynamic Experience Timeline:** Riwayat kerja dengan bukti publik yang relevan; pekerjaan internal ditandai transparan tanpa membocorkan data perusahaan.
+- **Karya & Pengalaman Pilihan:** Menampilkan proyek media/event dan sistem informasi secara seimbang.
+- **Data-Driven Architecture:** Konten utama berada di `cv_data.js`, sehingga pembaruan pengalaman dan karya tidak perlu mengubah struktur halaman.
 - **Fast Performance:** Dioptimalkan dengan HTML5, CSS3, dan Vanillajs tanpa beban framework berat.
 
 ---
@@ -28,6 +29,7 @@ Lulusan S1 Sistem Informasi Universitas Dian Nuswantoro (IPK 3.54/4.00) dengan k
 
 ```text
 ├── index.html         # Halaman utama portofolio web
-├── cv_data.json       # Model data terstruktur (Profil, Pengalaman, Keahlian, Tautan Bukti)
-├── assets/            # Aset pendukung (Gambar, ikon, dokumen CV PDF)
+├── cv_data.js         # Data profil, pengalaman, keahlian, dan karya
+├── app.js             # Renderer dinamis dan interaksi halaman
+├── styles.css         # Tampilan responsif
 └── README.md          # Dokumentasi repository

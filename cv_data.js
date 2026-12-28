@@ -1,43 +1,208 @@
-/** Portfolio data for Muhammad Fahrizal. Keep confidential work non-sensitive. */
+/** Portfolio data for Muhammad Fahrizal — Admin Support | Administrasi & Pengolahan Data. */
 window.CV_DATA = {
   personal_info: {
     name: "Muhammad Fahrizal",
-    title: "Corporate Communication · Visual Media · Event & Client Relations",
-    bio: "Lulusan S1 Sistem Informasi Universitas Dian Nuswantoro (IPK 3,54/4,00) dengan pengalaman lintas media visual, pengelolaan konten, koordinasi event, dan komunikasi dengan klien. Terbiasa menerjemahkan kebutuhan menjadi paket layanan, jadwal produksi, materi promosi, serta pelaporan yang rapi—dengan nilai tambah di administrasi, Excel, dan dukungan sistem informasi.",
-    email: "fahrizal55250@gmail.com", phone: "+62 858-0316-5340", location: "Batang, Jawa Tengah, Indonesia",
+    title: "Admin Support | Administrasi & Pengolahan Data",
+    bio: "Lulusan S1 Sistem Informasi Universitas Dian Nuswantoro (IPK 3.54/4.00) dan memiliki sertifikasi Associate Data Scientist BNSP, dengan keunggulan pada pengolahan dan pengelolaan data. Berpengalaman menggabungkan ±3.000 data peserta pelatihan periode 2018–2025 dari puluhan file Excel ke dalam satu tabel induk di Dinas Tenaga Kerja Kabupaten Batang, serta mengolah data SAP (termasuk data invoice) saat magang sebagai IT Report di PT Bahana Bhumiphala Persada. Didukung pengalaman lebih dari 5 tahun di bidang fotografi, videografi, dan produksi konten yang membentuk kemampuan komunikasi dengan klien dan kerja sama tim.",
+    email: "fahrizal55250@gmail.com",
+    phone: "+62 858-0316-5340",
+    location: "Batang, Jawa Tengah, Indonesia",
     profile_image: "potrait-formal.jpg",
-    cv_pdf_link: "https://drive.google.com/file/d/14Ft5r4US7jnXeMQFjDgKgZ0F02ihi2EB/view?usp=sharing",
-    socials: { linkedin: "https://linkedin.com/in/muhammadfahrizal290504", github: "https://github.com/fahrizall29", instagram: "https://www.instagram.com/hrabb_/", whatsapp: "https://wa.me/6285803165340" }
+    cv_pdf_link: "https://drive.google.com/file/d/1g9BIGaLJr7hP-fx0BXbGqLe9xYmKBFZe/view?usp=sharing",
+    socials: {
+      linkedin: "https://linkedin.com/in/muhammadfahrizal290504",
+      github: "https://github.com/fahrizall29",
+      instagram: "https://www.instagram.com/hrabb_/",
+      whatsapp: "https://wa.me/6285803165340"
+    }
   },
   experiences: [
-    { id: "exp-bahana", company: "PT Bahana Bhumipala Persada", role: "IT Report Intern · MagangHub Batch 3A", period: "Nov 2026 – Sekarang", description: "Mendukung pengembangan sistem monitoring down payment dari nol untuk membantu pelacakan PO, termin, persentase pembayaran, dan informasi barang. Membantu pengambilan data serta invoice di SAP Business One, dukungan perangkat untuk staf, dan maintenance database bersama mentor.", skills: ["Reporting", "SAP Business One", "Workflow Monitoring", "IT Support", "Database Maintenance"], bukti_label: "Pekerjaan Bersifat Internal" },
-    { id: "exp-scars", company: "SCARS ID", role: "Creative Specialist", period: "Jan 2025 – Jul 2026", description: "Menangani foto, video, dan editing untuk kebutuhan promosi serta dokumentasi event. Berkomunikasi langsung dengan klien untuk menggali kebutuhan, menjelaskan paket dan harga jasa foto/video/live streaming, serta membantu koordinasi media untuk event dan wedding organizer.", skills: ["Client Communication", "Visual Production", "Event Documentation", "Wedding Organizer", "Service Packaging"], bukti_ig_link: "https://www.instagram.com/scars_id/", bukti_label: "Lihat karya SCARS ID" },
-    { id: "exp-vallery", company: "The Vallery Aesthetic Clinic", role: "Media & Content Specialist · Freelance", period: "Feb 2025 – Sep 2025", description: "Memproduksi video konten untuk kebutuhan media sosial dan iklan klinik, dengan pola kerja berbasis jadwal produksi dan target konten yang disepakati.", skills: ["Video Production", "Social Media Content", "Ad Creative", "Content Scheduling"], bukti_ig_link: "https://www.instagram.com/thevalleryaestheticclinic/", bukti_label: "Lihat akun The Vallery" },
-    { id: "exp-disnaker", company: "Dinas Ketenagakerjaan Kabupaten Batang", role: "IT Support Intern", period: "Feb 2025 – Apr 2025", description: "Mengelola pembaruan lowongan pada portal Batang Career, membantu monitoring konten media sosial dan administrasi peserta BLK. Mengonsolidasikan sekitar 3.000 data peserta pelatihan (2018–2025) dari puluhan file Excel menjadi master data, serta membantu penggantian router di sekitar 10 kelas BLK.", skills: ["Excel Data Consolidation", "Web Administration", "IT Support", "Content Monitoring", "Public Service"], bukti_ig_link: "https://www.instagram.com/disnaker_batang/", bukti_label: "Lihat akun Disnaker Batang" },
-    { id: "exp-spikoe", company: "Spikoe Nenek Moyang Semarang", role: "Social Media Marketing Specialist · Freelance", period: "Jul 2024 – Jun 2025", description: "Menyusun KPI dan content calendar, mengatur jadwal pengambilan serta unggah konten, menulis caption, dan menyiapkan materi promosi termasuk kebutuhan iklan media sosial untuk brand F&B.", skills: ["Content Calendar", "Copywriting", "Social Media Ads", "Food Visual", "KPI Tracking"], bukti_ig_link: "https://www.instagram.com/spikoe_nenekmoyang/", bukti_label: "Lihat akun Spikoe" },
-    { id: "exp-tarik", company: "Tarik Shoot", role: "Founder · Photographer & Operational Lead", period: "2020 – 2024", description: "Merintis layanan foto/video yang berawal dari dokumentasi otomotif dan berkembang ke pre-wedding serta yearbook. Menangani komunikasi awal dengan klien, perencanaan pengambilan gambar, produksi, hingga penyerahan hasil; juga bekerja freelance sebagai backup/assistant media untuk vendor lain.", skills: ["Client Handling", "Photography", "Videography", "Production Planning", "Post-production"], bukti_label: "Portofolio sedang dikurasi" },
-    { id: "exp-antara", company: "Antara Kata Photo", role: "Photographer · Freelance", period: "2021", description: "Mendukung produksi dokumentasi dan kebutuhan visual yearbook bersama vendor lokal di Batang.", skills: ["Yearbook Photography", "Team Production", "Photo Editing"], bukti_ig_link: "https://www.instagram.com/antarakataphoto/", bukti_label: "Lihat akun Antara Kata" }
+    {
+      id: "exp-bahana",
+      company: "PT Bahana Bhumiphala Persada",
+      role: "IT Report Intern (Magang Nasional, MagangHub Kemnaker) · Gringsing, Batang",
+      period: "Nov 2026 – Sekarang",
+      description: "Mengambil, mengolah, dan memvalidasi data transaksi dari SAP Business One (termasuk dokumen invoice) serta SAP HANA (ekspor CSV) untuk laporan operasional dan pencocokan data. Merancang laporan dan query (SAP HANA, SQL) bersama mentor untuk mendukung migrasi sistem industri plywood (PPIC & costing), memetakan alur proses produksi dan administrasi melalui observasi lapangan dan flowchart, serta mengembangkan sistem web monitoring down payment (DP) vendor berbasis MySQL untuk tim Purchasing dan Finance.",
+      skills: ["SAP Business One & HANA", "SQL & MySQL", "Rekonsiliasi & Pelaporan", "Flowchart & Dokumentasi", "Koordinasi Lintas Departemen"],
+      bukti_label: "Pekerjaan Bersifat Internal"
+    },
+    {
+      id: "exp-disnaker",
+      company: "Disnaker Kabupaten Batang",
+      role: "Information Technology Support Officer (Apprenticeship, Kemnaker RI) · Batang, Jawa Tengah",
+      period: "Feb 2025 – Apr 2025",
+      description: "Menggabungkan dan merapikan ±3.000 data peserta BLK (2018–2025) dari puluhan file Excel menjadi satu tabel master terstruktur berdasarkan tanggal, jurusan, dan pelatihan. Mengelola dokumen pendaftar pelatihan BLK, verifikasi kelengkapan berkas digital, basis data administratif (Excel, MySQL), serta bertugas sebagai administrator portal Batang Karir, evaluasi PIECES, pemantauan media sosial, dan pemasangan jaringan kabel LAN untuk ±10 kelas BLK.",
+      skills: ["Rekapitulasi Excel (±3.000 Data)", "Administrasi & Pengarsipan", "Portal Batang Karir", "Evaluasi PIECES", "IT Support & Jaringan LAN"],
+      bukti_ig_link: "https://www.instagram.com/disnaker_batang/",
+      bukti_label: "Lihat akun Disnaker Batang"
+    },
+    {
+      id: "exp-scars",
+      company: "SCARS_ID",
+      role: "Creative Specialist (Contract) · Semarang",
+      period: "Jan 2025 – Jul 2026",
+      description: "Berkoordinasi langsung dengan klien untuk mendiskusikan kebutuhan, penawaran paket layanan, dan harga hingga tercapai kesepakatan kerja sama foto, video, dan live streaming. Mengelola penjadwalan eksekusi produksi end-to-end, pengarsipan aset visual digital secara terstruktur, konsistensi merek, serta dokumentasi event dan layanan wedding organizer sesuai target jadwal.",
+      skills: ["Koordinasi Klien", "Penjadwalan Produksi", "Pengarsipan Aset Digital", "Dokumentasi Event"],
+      bukti_ig_link: "https://www.instagram.com/scars_id/",
+      bukti_label: "Lihat karya SCARS_ID"
+    },
+    {
+      id: "exp-vallery-spikoe",
+      company: "The Vallery Aesthetic Clinic & Spikoe Nenek Moyang (Toko Roti)",
+      role: "Content Specialist & Social Media Marketing Specialist (Freelance) · Semarang",
+      period: "Jul 2024 – Sep 2025",
+      description: "The Vallery Aesthetic Clinic (Feb 2025 – Sep 2025): Memproduksi video promosi iklan, Instagram, dan TikTok sesuai jadwal, KPI, serta target bisnis klinik. Spikoe Nenek Moyang (Jul 2024 – Jun 2025): Membangun strategi konten dari awal, menyusun jadwal pengambilan dan unggahan, penulisan caption, iklan, KPI, serta pemotretan produk.",
+      skills: ["Content Planning", "Penjadwalan & KPI", "Social Media Marketing", "Produksi Video & Produk"],
+      bukti_ig_link: "https://www.instagram.com/thevalleryaestheticclinic/",
+      bukti_label: "Lihat akun The Vallery"
+    },
+    {
+      id: "exp-tarik-antara",
+      company: "Tarik.shoot & Antara Kata Photo",
+      role: "Founder, Operational Lead & Photographer (Self-Employed / Freelance) · Batang",
+      period: "Nov 2020 – Agu 2024",
+      description: "Tarik.shoot (Nov 2020 – Agu 2024): Mengelola operasional usaha jasa foto/video (otomotif, prewedding, yearbook) dan menyelesaikan 50+ proyek dari tahap konsultasi, penjadwalan, hingga serah terima hasil akhir. Antara Kata Photo (2021): Menangani dokumentasi fotografi (fokus yearbook) dan penyuntingan visual bersama vendor.",
+      skills: ["Manajemen Operasional", "50+ Proyek Klien", "Penjadwalan & Serah Terima", "Fotografi & Editing"],
+      bukti_label: "Portofolio sedang dikurasi"
+    }
   ],
   projects: [
-    { number: "01", title: "Zillenial Run & Concert", role: "PIC Media · 28 Oktober 2025 · Kantor Gubernur Jawa Tengah", tags: ["Event Media", "Sponsor Coordination", "SAGA Sportswear"], problem: "Event lari dengan rangkaian konser membutuhkan dokumentasi yang tetap mengikuti alur acara dan kebutuhan eksposur sponsor.", solution: "Menjadi PIC media dengan fokus pada kebutuhan sponsor SAGA Sportswear, berkoordinasi agar materi dokumentasi relevan dengan aktivitas event dan brand exposure.", bukti_ig_link: "https://www.instagram.com/reel/DQ11ft3E3OP/?knvt=eXloMzlzN3g2ZGcz", bukti_label: "Tonton Reel Zillenial" },
-    { number: "02", title: "Valeasi Fest Pekalongan", role: "Liaison Officer · 16 September 2023", tags: ["Liaison Officer", "Guest Star", "Event Coordination"], problem: "Kebutuhan guest star harus selaras dengan kesiapan hotel, konsumsi, transportasi, soundcheck, rider, dan rundown panitia.", solution: "Menjadi LO untuk band Remember of Today: mengoordinasikan akomodasi, konsumsi, perjalanan, jadwal soundcheck, rider, dan komunikasi dengan panitia agar talent nyaman serta tepat waktu.", bukti_ig_link: "https://www.instagram.com/valeasi.fest?jplx=ZWJ0MWc2bzN4anI5", bukti_label: "Lihat Instagram Valeasi Fest" },
-    { number: "03", title: "Ekspectanica Semarang", role: "Assistant Stage Manager · 9 September 2023", tags: ["Stage Management", "Concert", "Technical Coordination"], problem: "Konser multi-kota memerlukan koordinasi panggung yang disiplin agar transisi dan jadwal penampil berjalan sesuai rundown.", solution: "Mendukung stage manager pada pelaksanaan kota Semarang melalui koordinasi kebutuhan panggung dan komunikasi dengan tim operasional di hari acara.", bukti_ig_link: "https://www.instagram.com/ekspectanica_?evlk=YmgyNG1pbGRrbDA1", bukti_label: "Lihat Instagram Ekspectanica" },
-    { number: "04", title: "Sistem Monitoring Down Payment", role: "IT Report Intern · 2026 · On Progress", tags: ["Workflow", "Reporting", "Finance Support"], problem: "Status pembayaran berdasarkan PO membutuhkan pemantauan yang terstruktur, termasuk termin, progres pembayaran, dan detail barang.", solution: "Sistem sedang dalam pengembangan sebagai alat bantu pencatatan dan pelacakan. Detail, data, serta tampilan tidak dipublikasikan karena merupakan informasi privat internal perusahaan.", bukti_label: "On progress · privat internal perusahaan" },
-    { number: "05", title: "Sistem POS & Manajemen Stok — SPBU Pertamina", role: "Proyek mandiri · Pengembangan sistem · 2026 · Dalam pengembangan", tags: ["Laravel", "TypeScript", "Vite", "Web POS"], problem: "Pencatatan stok BBM masuk/keluar dan pendapatan di SPBU 44.512.17 perlu dipantau lebih rapi agar data mudah dicek.", solution: "Merancang sistem web untuk pencatatan stok dan pendapatan; backend Laravel dipisahkan dari frontend SPA Vite/TypeScript yang berkomunikasi lewat API. Sistem belum di-deploy.", bukti_label: "Dalam pengembangan" },
-    { number: "06", title: "Business Process Reengineering — EMEFDI Store", role: "Proyek akhir kuliah · Analisis sistem · 2026", tags: ["BPMN 2.0", "BPR", "Fishbone", "System Blueprint"], problem: "Pengelolaan stok dan transaksi penjualan manual memicu disparitas inventaris, keterlambatan laporan, dan inefisiensi alur kerja.", solution: "Melakukan wawancara/observasi, menyusun proses AS-IS dan TO-BE dengan BPMN, Fishbone, Use Case, Class Diagram, serta rancangan kebutuhan sistem.", bukti_ig_link: "https://drive.google.com/file/d/1TkpbEA3eHJ3mfxQMPoCtOhXN9q14Ds3V/view?usp=sharing", bukti_label: "Buka dokumen proyek" },
-    { number: "07", title: "E-KRB Batang — Dashboard Kawasan Rawan Bencana", role: "Analisis data dan web · Layanan publik · 2026", tags: ["Analisis Data", "Microsoft Excel", "HTML5 / CSS3", "GitHub Pages"], problem: "Data kawasan rawan bencana Kabupaten Batang sebelumnya berbentuk tabel statis.", solution: "Merapikan serta mengelompokkan data di Excel, lalu membangun dashboard web yang menampilkan ringkasan dan visualisasi informasi.", bukti_ig_link: "https://fahrizall29.github.io/ekrb-batang/", bukti_label: "Buka dashboard" },
-    { number: "08", title: "Academic Information System (SIAKAD)", role: "Aplikasi web · Proyek kuliah · 2024", tags: ["Python (Flask)", "MySQL", "BPMN", "Role-Based Access"], problem: "Pengelolaan KRS, jadwal, dan nilai memerlukan akses berbeda untuk admin, dosen, dan mahasiswa.", solution: "Memetakan hak akses dan ERD; membangun aplikasi Flask/MySQL untuk registrasi kuliah, perhitungan IPK, dan cetak transkrip.", bukti_ig_link: "https://drive.google.com/file/d/1oIy0Tzo34tG0cTGxo-iasuKsbbvpgPo8/view?usp=sharing", bukti_label: "Buka dokumen proyek" },
-    { number: "09", title: "Mobile Menu & Cashier Application", role: "Aplikasi mobile · Proyek kuliah · 2024", tags: ["Flutter", "Dart", "Mobile POS", "State Management"], problem: "Aplikasi kasir perlu mendukung pemilihan menu, pencatatan pesanan, dan penghitungan transaksi.", solution: "Membuat aplikasi Flutter/Dart dengan katalog menu, keranjang, pilihan pembayaran, subtotal, dan ringkasan transaksi.", bukti_ig_link: "https://drive.google.com/file/d/1tz_RahrYd-xTTuLQb2k9LOfyWZbQDaKw/view?usp=sharing", bukti_label: "Buka dokumen proyek" },
-    { number: "10", title: "Library Information & Cashier System", role: "Aplikasi desktop · Proyek kuliah · 2024", tags: ["C++", "Data Structures", "File Handling", "Desktop App"], problem: "Administrasi peminjaman, pengembalian, dan denda buku membutuhkan pencatatan yang terstruktur.", solution: "Membangun program C++ untuk katalog, anggota, peminjaman, pengembalian, dan perhitungan denda dengan penyimpanan file.", bukti_ig_link: "https://drive.google.com/file/d/1GB-oRQyqnftWD3hRS_gmq9J8gf5fvkug/view?usp=sharing", bukti_label: "Buka dokumen proyek" },
-    { number: "11", title: "Evaluasi Website Batang Karir dengan PIECES", role: "Evaluasi situs · Layanan publik · 2025", tags: ["PIECES Method", "Analisis Sistem", "Proses Bisnis", "UX Evaluation"], problem: "Situs layanan informasi lowongan kerja perlu ditinjau dari sisi kinerja, informasi, kontrol, efisiensi, dan layanan.", solution: "Melakukan evaluasi menggunakan enam aspek PIECES serta menyusun temuan dan usulan perbaikan situs.", bukti_ig_link: "https://drive.google.com/file/d/15a5F0QhJQD_Gfxq_egF2WFmcBqneR55M/view?usp=sharing", bukti_label: "Buka dokumen proyek" },
-    { number: "12", title: "Optimasi Pendapatan Barbershop — Program Linear", role: "Riset operasi · Analisis usaha · 2025", tags: ["Linear Programming", "Operations Research", "Simplex Method", "Business Analysis"], problem: "Kombinasi layanan Gamal Barbershop perlu ditentukan dengan mempertimbangkan batas waktu operasional dan kapasitas.", solution: "Menyusun model program linear dan membandingkan kombinasi layanan menggunakan metode grafik serta simpleks.", bukti_ig_link: "https://drive.google.com/file/d/1D01itD9t-_9J8m4ZFIoJGs5lrURpKEVC/view?usp=sharing", bukti_label: "Buka dokumen proyek" }
+    {
+      number: "01",
+      title: "Sistem Monitoring Down Payment",
+      role: "IT Report Intern · PT Bahana Bhumiphala Persada · 2026 · On Progress",
+      tags: ["MySQL", "Workflow", "Reporting", "Finance Support"],
+      problem: "Pencatatan dan pelacakan status pembayaran berbasis PO (termin, progres pembayaran, dan detail barang) memerlukan sistem bantu agar proses input tim Purchasing dan pemantauan tim Finance lebih terstruktur.",
+      solution: "Membangun sistem web monitoring down payment (DP) vendor berbasis MySQL untuk mendukung workflow, reporting, serta finance support. Detail, data, dan tampilan bersifat privat internal perusahaan.",
+      bukti_label: "On progress · privat internal perusahaan"
+    },
+    {
+      number: "02",
+      title: "BPR Brand Fashion Emefdi Store",
+      role: "Tugas Akhir S1 · Lead Business & System Analyst · 2025–2026",
+      tags: ["BPMN 2.0", "BPR", "Fishbone", "Use Case & Class Diagram"],
+      problem: "Pengelolaan stok manual memicu keterlambatan laporan dan ketidakefisienan alur kerja operasional.",
+      solution: "Menganalisis proses bisnis menggunakan BPMN 2.0, Fishbone, Use Case, dan Class Diagram untuk menyusun blueprint sistem informasi terintegrasi dan pemodelan AS-IS/TO-BE.",
+      bukti_ig_link: "https://drive.google.com/file/d/1TkpbEA3eHJ3mfxQMPoCtOhXN9q14Ds3V/view?usp=sharing",
+      bukti_label: "Buka dokumen proyek"
+    },
+    {
+      number: "03",
+      title: "Sistem POS & Manajemen Stok BBM SPBU 44.512.17",
+      role: "Full-Stack Developer & System Analyst · 2026",
+      tags: ["Laravel", "Vite", "TypeScript", "Web POS"],
+      problem: "Pencatatan stok BBM dan pendapatan harian perlu dikelola secara rapi dan mudah dipantau.",
+      solution: "Membangun aplikasi web pencatatan stok BBM dan pendapatan harian menggunakan Laravel, Vite, dan TypeScript.",
+      bukti_label: "Proyek Sistem Informasi"
+    },
+    {
+      number: "04",
+      title: "Dashboard Analisis Daerah Rawan Bencana Kabupaten Batang",
+      role: "Data Analyst & Developer · 2026",
+      tags: ["Microsoft Excel", "Analisis Data", "Dashboard Web"],
+      problem: "Dataset daerah rawan bencana Kabupaten Batang perlu diolah agar informasinya mudah dibaca dan dianalisis.",
+      solution: "Mengolah dataset Excel dan menyajikan dashboard interaktif untuk memvisualisasikan data kawasan rawan bencana.",
+      bukti_ig_link: "https://fahrizall29.github.io/ekrb-batang/",
+      bukti_label: "Buka dashboard"
+    },
+    {
+      number: "05",
+      title: "Evaluasi Kinerja Portal Batang Karir (PIECES)",
+      role: "Evaluasi Sistem · Disnaker Batang · 2025",
+      tags: ["PIECES Framework", "Analisis Sistem", "Layanan Publik"],
+      problem: "Situs publik layanan informasi lowongan kerja Disnaker Batang perlu dievaluasi untuk memastikan akurasi dan kualitas layanan.",
+      solution: "Mengevaluasi situs publik Disnaker Batang pada 6 domain PIECES dan menyusun rekomendasi optimasi.",
+      bukti_ig_link: "https://drive.google.com/file/d/15a5F0QhJQD_Gfxq_egF2WFmcBqneR55M/view?usp=sharing",
+      bukti_label: "Buka dokumen proyek"
+    },
+    {
+      number: "06",
+      title: "Sistem Informasi Akademik (SIAKAD)",
+      role: "Pengembangan Sistem · 2025",
+      tags: ["Python", "HTML / CSS", "MySQL", "BPMN 2.0 & Figma"],
+      problem: "Pengelolaan data akademik memerlukan sistem web yang terdokumentasi dengan jelas.",
+      solution: "Mengembangkan web SIAKAD (Python, HTML, CSS, MySQL) lengkap dengan dokumentasi Use Case, Activity Diagram, BPMN 2.0, dan Figma.",
+      bukti_ig_link: "https://drive.google.com/file/d/1oIy0Tzo34tG0cTGxo-iasuKsbbvpgPo8/view?usp=sharing",
+      bukti_label: "Buka dokumen proyek"
+    },
+    {
+      number: "07",
+      title: "Aplikasi Kasir Mobile, Perpustakaan & Optimasi Gamal Barbershop",
+      role: "Proyek Kuliah · 2024",
+      tags: ["Flutter / Dart", "C++ OOP", "Program Linear"],
+      problem: "Kebutuhan prototipe sistem pencatatan transaksi kasir, administrasi perpustakaan, serta optimasi pendapatan usaha.",
+      solution: "Mengembangkan prototipe aplikasi kasir mobile (Flutter/Dart) dan perpustakaan (C++ OOP), serta pemodelan program linear (Grafik dan Simplex) untuk optimasi pendapatan Gamal Barbershop.",
+      bukti_ig_link: "https://drive.google.com/file/d/1tz_RahrYd-xTTuLQb2k9LOfyWZbQDaKw/view?usp=sharing",
+      bukti_label: "Buka dokumen proyek"
+    },
+    {
+      number: "08",
+      title: "Zillenial Run & Concert",
+      role: "PIC Media (Sponsor SAGA Sportswear) · Semarang · 28 Okt 2025",
+      tags: ["Koordinasi Media", "Sponsor", "Event"],
+      problem: "Kebutuhan koordinasi media khusus sponsor pada event lari dan konser (Tenxi, Serempet Gudal).",
+      solution: "Menangani kebutuhan koordinasi media khusus sponsor SAGA Sportswear secara mandiri selama rangkaian acara.",
+      bukti_ig_link: "https://www.instagram.com/reel/DQ11ft3E3OP/?knvt=eXloMzlzN3g2ZGcz",
+      bukti_label: "Tonton Reel Zillenial"
+    },
+    {
+      number: "09",
+      title: "Valeasi Fest Pekalongan",
+      role: "Liaison Officer · Pekalongan · Jul 2023 – Sep 2023",
+      tags: ["Administrasi Teknis", "Akomodasi", "Liaison Officer"],
+      problem: "Kebutuhan administrasi teknis dan akomodasi band tamu (Remember of Today) harus terkoordinasi rapi.",
+      solution: "Mengatur administrasi teknis dan akomodasi band tamu, meliputi hotel, makan, kepulangan, jadwal soundcheck, rider, serta komunikasi panitia.",
+      bukti_ig_link: "https://www.instagram.com/valeasi.fest?jplx=ZWJ0MWc2bzN4anI5",
+      bukti_label: "Lihat Instagram Valeasi Fest"
+    },
+    {
+      number: "10",
+      title: "Ekspectanica \"Healing de Java\" Semarang",
+      role: "Assistant Stage Manager · Semarang · Sep 2023",
+      tags: ["Penjadwalan", "Koordinasi Tim", "Konser 5 Kota"],
+      problem: "Konser 5 kota membutuhkan pengaturan jadwal dan durasi tampil yang tepat waktu.",
+      solution: "Mengatur jadwal dan durasi tampil serta berkoordinasi dengan tim produksi, sound, dan lighting.",
+      bukti_ig_link: "https://www.instagram.com/ekspectanica_?evlk=YmgyNG1pbGRrbDA1",
+      bukti_label: "Lihat Instagram Ekspectanica"
+    }
   ],
   skills: [
-    { category: "Corporate Communication & Client Relations", items: [{ name: "Komunikasi Klien & Penggalian Kebutuhan", level: 90 }, { name: "Koordinasi Event, Vendor & Talent", level: 88 }, { name: "Presentasi Layanan & Follow-up Tertulis", level: 86 }, { name: "Administrasi & Pelaporan", level: 88 }] },
-    { category: "Media, Content & Social Media", items: [{ name: "Fotografi, Videografi & Editing", level: 92 }, { name: "Content Planning & Content Calendar", level: 90 }, { name: "Caption & Materi Promosi", level: 87 }, { name: "Social Media Ads", level: 82 }] },
-    { category: "IT, Data & Workflow", items: [{ name: "Microsoft Excel & Konsolidasi Data", level: 88 }, { name: "Web Administration & GitHub Pages", level: 84 }, { name: "SAP Business One", level: 70 }, { name: "IT Support & Troubleshooting", level: 80 }] }
+    {
+      category: "Excel & Pengolahan Data",
+      items: [
+        { name: "Penggabungan, Pengecekan & Rekapitulasi Excel", level: 90 },
+        { name: "VLOOKUP, IF & Pivot Table (Dasar)", level: 85 },
+        { name: "SQL / MySQL (Dasar)", level: 80 },
+        { name: "SAP Business One & SAP HANA (Dasar)", level: 75 }
+      ]
+    },
+    {
+      category: "Administrasi & Komunikasi",
+      items: [
+        { name: "Input & Pengolahan Data Sistem", level: 90 },
+        { name: "Pengarsipan & Pengelolaan Dokumen", level: 88 },
+        { name: "Penyusunan Laporan Operasional & Monitoring", level: 88 },
+        { name: "Koordinasi Lintas Departemen & Kerja Sama Tim", level: 88 }
+      ]
+    },
+    {
+      category: "Microsoft Office, Analisis Bisnis & IT",
+      items: [
+        { name: "Microsoft Excel, Word, PowerPoint & Google Workspace", level: 90 },
+        { name: "BPR, AS-IS/TO-BE, BPMN 2.0, UML, PIECES & Fishbone", level: 85 },
+        { name: "Administrasi Website, IT Support & Dasar Jaringan", level: 84 },
+        { name: "Python, Laravel (PHP), TypeScript, HTML/CSS, Figma", level: 80 }
+      ]
+    }
   ],
   certifications: [
-    { title: "Associate Data Scientist", issuer: "BNSP – LSP Universitas Dian Nuswantoro", image: "bnsp data scientist.jpg", date: "2023" }, { title: "Foundations of User Experience (UX) Design", issuer: "Google / Coursera", image: "google ui ux.jpg", date: "2023" }, { title: "Machine Learning Capstone Project", issuer: "IBM / Tech Academy", image: "machine learning capstone.jpg", date: "2023" }, { title: "AI Literacy for Everyone", issuer: "BASS Training Center", image: "sertif ai.jpg", date: "2023" }, { title: "Exploratory Data Analysis for Machine Learning", issuer: "IBM / Coursera", image: "data analisis.jpg", date: "2022" }, { title: "Create Your First Web App with Python and Flask", issuer: "Coursera / Python Institute", image: "web python.jpg", date: "2022" }, { title: "Supervised Machine Learning: Regression", issuer: "IBM", image: "reggresion.jpg", date: "2022" }, { title: "Jaringan Komputer Dasar", issuer: "ID-Networkers / Cisco", image: "jaringan dasar.jpg", date: "2021" }
+    { title: "Associate Data Scientist", issuer: "BNSP (2026–2029) · ID: 62015 2511 5 009682 2026", image: "bnsp data scientist.jpg", date: "2026" },
+    { title: "Jaringan Komputer Dasar", issuer: "ID-Networkers (2026–2029) · ID: IDN-1780548034-180-77745", image: "jaringan dasar.jpg", date: "2026" },
+    { title: "AI Literacy for Everyone: Understand, Apply, Create", issuer: "BASS Training Center & Consultant (2025–2027) · ID: CERT-C4T5AINO6KHA", image: "sertif ai.jpg", date: "2025" },
+    { title: "Create Your First Web App with Python and Flask", issuer: "Coursera (2025) · ID: JN8TP4GNGWTT", image: "web python.jpg", date: "2025" },
+    { title: "Foundations of UX Design", issuer: "Google / Coursera (2025) · ID: QNR6R9UFSOEN", image: "google ui ux.jpg", date: "2025" },
+    { title: "Exploratory Data Analysis for Machine Learning", issuer: "IBM / Coursera (2025) · ID: WJVCJZ7QPJ34", image: "data analisis.jpg", date: "2025" },
+    { title: "Machine Learning Capstone Project", issuer: "IBM / Coursera (2025)", image: "machine learning capstone.jpg", date: "2025" },
+    { title: "Supervised Machine Learning: Regression", issuer: "IBM / Coursera (2025)", image: "reggresion.jpg", date: "2025" }
   ]
 };

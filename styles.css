@@ -3,73 +3,73 @@
    ========================================================================== */
 
 :root {
-  /* Light Theme Palette */
-  --bg-primary: #f8fafc;
-  --bg-surface: #ffffff;
-  --bg-card: rgba(255, 255, 255, 0.85);
-  --bg-card-hover: #ffffff;
-  --text-primary: #0f172a;
-  --text-secondary: #475569;
-  --text-muted: #94a3b8;
-  --border-color: rgba(226, 232, 240, 0.8);
-  --border-glow: rgba(59, 130, 246, 0.3);
+  /* Light Theme Palette - Once UI Magic Portfolio */
+  --bg-primary: #ffffff;
+  --bg-surface: #fafafa;
+  --bg-card: #ffffff;
+  --bg-card-hover: #f4f4f5;
+  --text-primary: #09090b;
+  --text-secondary: #52525b;
+  --text-muted: #71717a;
+  --border-color: rgba(0, 0, 0, 0.08);
+  --border-glow: rgba(0, 0, 0, 0.18);
   
-  /* Brand Accents */
-  --accent-primary: #3b82f6;
-  --accent-hover: #2563eb;
-  --accent-gradient: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
-  --accent-gradient-glow: radial-gradient(circle, rgba(59, 130, 246, 0.15) 0%, rgba(139, 92, 246, 0.05) 70%);
-  --chip-bg: rgba(59, 130, 246, 0.1);
-  --chip-text: #2563eb;
+  /* Monochrome + Subtle Accent */
+  --accent-primary: #09090b;
+  --accent-hover: #27272a;
+  --accent-gradient: #09090b;
+  --accent-gradient-glow: none;
+  --chip-bg: #f4f4f5;
+  --chip-text: #18181b;
   
-  /* Instagram Gradient Accent */
-  --ig-gradient: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  /* Instagram Accent */
+  --ig-gradient: #18181b;
   
-  /* UI Feedback */
-  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.03);
-  --shadow-md: 0 10px 30px -10px rgba(0, 0, 0, 0.08);
-  --shadow-lg: 0 20px 40px -15px rgba(0, 0, 0, 0.12);
-  --glass-bg: rgba(255, 255, 255, 0.7);
-  --glass-border: 1px solid rgba(255, 255, 255, 0.5);
-  --backdrop-blur: blur(16px);
+  /* UI Feedback - Flat Once UI Borders */
+  --shadow-sm: none;
+  --shadow-md: 0 2px 8px rgba(0, 0, 0, 0.04);
+  --shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.06);
+  --glass-bg: rgba(255, 255, 255, 0.85);
+  --glass-border: 1px solid rgba(0, 0, 0, 0.08);
+  --backdrop-blur: blur(12px);
   
   /* Typography & Spacing */
   --font-heading: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
   --font-body: 'Inter', system-ui, -apple-system, sans-serif;
-  --radius-sm: 8px;
-  --radius-md: 16px;
-  --radius-lg: 24px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
   --radius-full: 9999px;
-  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
-  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.2s ease;
 }
 
 [data-theme="dark"] {
-  /* Dark Theme Palette */
-  --bg-primary: #0b0f19;
-  --bg-surface: #111827;
-  --bg-card: rgba(17, 24, 39, 0.75);
-  --bg-card-hover: #1f2937;
-  --text-primary: #f8fafc;
-  --text-secondary: #94a3b8;
-  --text-muted: #64748b;
-  --border-color: rgba(255, 255, 255, 0.08);
-  --border-glow: rgba(99, 102, 241, 0.4);
+  /* Dark Theme Palette - Once UI Magic Portfolio */
+  --bg-primary: #0a0a0a;
+  --bg-surface: #121212;
+  --bg-card: #111111;
+  --bg-card-hover: #171717;
+  --text-primary: #ededed;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+  --border-color: rgba(255, 255, 255, 0.09);
+  --border-glow: rgba(255, 255, 255, 0.2);
   
-  /* Brand Accents */
-  --accent-primary: #60a5fa;
-  --accent-hover: #3b82f6;
-  --accent-gradient: linear-gradient(135deg, #60a5fa 0%, #a78bfa 100%);
-  --accent-gradient-glow: radial-gradient(circle, rgba(96, 165, 250, 0.2) 0%, rgba(167, 139, 250, 0.08) 70%);
-  --chip-bg: rgba(96, 165, 250, 0.15);
-  --chip-text: #93c5fd;
+  /* Monochrome + Crisp White Accent */
+  --accent-primary: #ededed;
+  --accent-hover: #ffffff;
+  --accent-gradient: #ededed;
+  --accent-gradient-glow: none;
+  --chip-bg: rgba(255, 255, 255, 0.06);
+  --chip-text: #d4d4d8;
   
   /* UI Feedback */
-  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.2);
-  --shadow-md: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
-  --shadow-lg: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
-  --glass-bg: rgba(17, 24, 39, 0.75);
-  --glass-border: 1px solid rgba(255, 255, 255, 0.1);
+  --shadow-sm: none;
+  --shadow-md: 0 2px 10px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.5);
+  --glass-bg: rgba(16, 16, 16, 0.8);
+  --glass-border: 1px solid rgba(255, 255, 255, 0.09);
 }
 
 /* ==========================================================================
@@ -304,12 +304,13 @@ button {
 }
 
 .btn-primary {
-  padding: 0.85rem 1.75rem;
-  background: var(--accent-gradient);
-  color: #ffffff;
+  padding: 0.75rem 1.5rem;
+  background: var(--accent-primary);
+  color: var(--bg-primary);
   font-weight: 600;
+  font-size: 0.92rem;
   border-radius: var(--radius-full);
-  box-shadow: 0 10px 25px -5px rgba(59, 130, 246, 0.4);
+  border: 1px solid transparent;
   transition: all var(--transition-fast);
   display: inline-flex;
   align-items: center;
@@ -317,8 +318,8 @@ button {
 }
 
 .btn-primary:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 15px 30px -5px rgba(59, 130, 246, 0.6);
+  background: var(--accent-hover);
+  transform: translateY(-1px);
 }
 
 .btn-secondary {
@@ -1210,5 +1211,156 @@ button {
   
   .hero-title {
     font-size: 2.25rem;
+  }
+}
+
+
+/* ==========================================================================
+   Magic Portfolio (/about) Two-Column Layout
+   ========================================================================== */
+.magic-about-container {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 7.5rem 1.5rem 4rem;
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 4rem;
+  align-items: start;
+}
+
+.magic-sidebar {
+  position: sticky;
+  top: 6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.magic-avatar-box {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+}
+
+.magic-avatar-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.magic-location {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.magic-lang-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.magic-chip {
+  font-size: 0.78rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  background: var(--bg-surface);
+}
+
+.magic-side-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-top: 0.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.magic-side-link {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: color var(--transition-fast);
+}
+
+.magic-side-link:hover {
+  color: var(--text-primary);
+}
+
+.magic-main {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  min-width: 0;
+}
+
+.magic-name {
+  font-family: var(--font-heading);
+  font-size: clamp(2.25rem, 4vw, 3.25rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  color: var(--text-primary);
+}
+
+.magic-role {
+  font-size: 1.25rem;
+  color: var(--text-secondary);
+  margin-top: 0.5rem;
+  font-weight: 500;
+}
+
+.magic-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.magic-bio {
+  margin-top: 1.5rem;
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--text-secondary);
+}
+
+.magic-section {
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.magic-section-title {
+  font-family: var(--font-heading);
+  font-size: 1.65rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 1.75rem;
+  color: var(--text-primary);
+}
+
+@media (max-width: 860px) {
+  .magic-about-container {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    padding-top: 6rem;
+  }
+
+  .magic-sidebar {
+    position: static;
+    align-items: flex-start;
+  }
+
+  .magic-side-nav {
+    display: none;
   }
 }
